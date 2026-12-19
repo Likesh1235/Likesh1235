@@ -404,33 +404,7 @@ class LikeshKanna:
 </div>
 
 
----
 
-# 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Likesh1235&theme=tokyo-night&hide_border=true&radius=16"/>
-
-</div>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Python-Expert-blue?style=for-the-badge&logo=python">
-
-<img src="https://img.shields.io/badge/Java-Developer-orange?style=for-the-badge&logo=openjdk">
-
-<img src="https://img.shields.io/badge/Spring-Boot-green?style=for-the-badge&logo=spring">
-
-<img src="https://img.shields.io/badge/AI-Engineer-purple?style=for-the-badge">
-
-<img src="https://img.shields.io/badge/Open-Source-success?style=for-the-badge">
-
-</p>
 
 ---
 
