@@ -510,34 +510,6 @@ class LikeshKanna:
 
 </div>
 
----
-
-# ❤️ Open Source Philosophy
-
-> *"Code is more than syntax—it's a way to solve problems, help people, and keep learning every day."*
-
----
-
-# 🚀 Current Mission
-
-```text
-Learn Continuously
-        │
-        ▼
-Build AI Systems
-        │
-        ▼
-Contribute to Open Source
-        │
-        ▼
-Share Knowledge
-        │
-        ▼
-Grow as an AI Engineer
-```
-
----
-
 <div align="center">
 
 If you enjoy my work, consider following my journey and exploring my repositories.
@@ -545,12 +517,6 @@ If you enjoy my work, consider following my journey and exploring my repositorie
 ⭐ Every contribution, idea, and project helps me grow as an engineer.
 
 </div>
-
----
-
-<div align="center">
-
-<img src="./assets/hero/footer.svg" width="100%"/>
 
 ### 💙 Thanks for visiting my profile!
 
