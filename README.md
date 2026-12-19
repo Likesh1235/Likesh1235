@@ -486,10 +486,6 @@ class LikeshKanna:
 
 <div align="center">
 
-If you enjoy my work, consider following my journey and exploring my repositories.
-
-⭐ Every contribution, idea, and project helps me grow as an engineer.
-
 </div>
 
 ### 💙 Thanks for visiting my profile!
