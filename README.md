@@ -490,6 +490,4 @@ class LikeshKanna:
 
 ### 💙 Thanks for visiting my profile!
 
-**Built with ❤️ by Likesh Kanna**
-
 </div>
