@@ -1,172 +1,116 @@
- <div align="center">
+<div align="center">
 
-<img src="./assets/hero/profile-circle.png" width="175" alt="Likesh Kanna"/>
+<img src="./assets/portfolio/hero.png" width="100%" alt="Likeshkanna S — B.Tech CSE AI & ML student at SRMIST, focused on applied AI and software engineering."/>
 
-<h1>👋 Hi, I'm LIKESHKANNA S</h1>
+# Hi, I'm Likeshkanna S 👋
 
-<img src="./assets/hero/hero.svg" width="100%" alt="Hero Banner"/>
+**Computer Science (AI & ML) student · Applied AI enthusiast · Backend development**
 
-**Applied AI Engineer | Backend Developer | AI/ML Enthusiast**
+I explore how machine learning, AI workflows and usable software can come together to solve practical problems.
 
-Building intelligent systems that solve real-world problems.
+<a href="mailto:likeshkanna74@gmail.com"><img src="https://img.shields.io/badge/Email-176B87?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/likesh-kanna-77467b30b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/Likesh1235?tab=repositories"><img src="https://img.shields.io/badge/Repositories-272B38?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Browse repositories"/></a>
+
+[Projects](#featured-projects) · [Technology](#technology--learning) · [Activity](#github-activity) · [Contact](#connect)
 
 </div>
 
----
+## Featured projects
 
-# 🚀 About Me
-
-```python
-class LikeshKanna:
-
-    def __init__(self):
-        self.name = "Likesh Kanna"
-        self.role = "Applied AI Engineer"
-        self.education = "B.Tech CSE (AI & ML)"
-        self.university = "SRM Institute of Science and Technology"
-        self.location = "Tamil Nadu 🇮🇳"
-
-        self.languages = ["Python 🐍", "Java ☕"]
-
-        self.backend = ["Spring Boot 🍃", "REST APIs"]
-
-        self.ai = [
-            "Machine Learning 🤖",
-            "Generative AI ✨",
-            "LLMs 🧠",
-            "AI Agents ⚡"
-        ]
-
-        self.current_focus = [
-            "Applied AI 🚀",
-            "Backend Development 💻",
-            "Building Real-World Projects"
-        ]
-
-    def motto(self):
-        return "Building AI systems that solve real-world problems."
-```
-
----
-
-# 🎓 Education
-
-<div align="center">
-
-| 🎓 Degree | 🏫 University | 🧠 Specialization | 📅 Graduation |
-|:---:|:---:|:---:|:---:|
-| **B.Tech** | **SRM Institute of Science and Technology** | **CSE (AI & ML)** | **2028** |
-
-</div>
-
----
-
-# 🛠 Tech Stack
-
-<div align="center">
+Explore the source code, architecture, documentation and available demos in each public repository.
 
 <table>
 <tr>
-<td align="center" width="140">
-<img src="./assets/icons/python.svg" width="65"/>
-<br><b>Python</b>
+<td width="50%" valign="top">
+<a href="https://github.com/Likesh1235/Multivariate-Process-Anomaly-Detection-Using-an-Autoencoder"><img src="./assets/portfolio/production-pulse.png" width="100%" alt="Production Pulse: multivariate process anomaly detection project"/></a>
+<p><strong>Production Pulse</strong></p>
+<p>Detects abnormal patterns in Tennessee Eastman Process sensor data using a calibrated autoencoder, with a FastAPI service and React dashboard.</p>
+<a href="https://github.com/Likesh1235/Multivariate-Process-Anomaly-Detection-Using-an-Autoencoder">Source and project documentation ↗</a>
 </td>
-<td align="center" width="140">
-<img src="./assets/icons/java.svg" width="65"/>
-<br><b>Java</b>
-</td>
-<td align="center" width="140">
-<img src="./assets/icons/spring.svg" width="65"/>
-<br><b>Spring Boot</b>
-</td>
-<td align="center" width="140">
-<img src="./assets/icons/docker.svg" width="65"/>
-<br><b>Docker</b>
+<td width="50%" valign="top">
+<a href="https://github.com/Likesh1235/RepoNexa"><img src="./assets/portfolio/reponexa.png" width="100%" alt="RepoNexa: local-first Git publishing studio"/></a>
+<p><strong>RepoNexa</strong></p>
+<p>A local-first developer utility designed to simplify GitHub publishing with repository validation, safe recovery and optional AI error guidance.</p>
+<a href="https://github.com/Likesh1235/RepoNexa">Source and documentation ↗</a> · <a href="https://likesh1235.github.io/RepoNexa/">Interactive demo ↗</a>
 </td>
 </tr>
 <tr>
-<td align="center">
-<img src="./assets/icons/database.svg" width="65"/>
-<br><b>Database</b>
+<td width="50%" valign="top">
+<a href="https://github.com/Likesh1235/SentinelAI"><img src="./assets/portfolio/sentinelai.png" width="100%" alt="SentinelAI: industrial safety intelligence prototype"/></a>
+<p><strong>SentinelAI</strong></p>
+<p>An industrial safety intelligence prototype exploring hazard reasoning, operational telemetry and worker safety workflows.</p>
+<a href="https://github.com/Likesh1235/SentinelAI">Source and project documentation ↗</a>
 </td>
-<td align="center">
-<img src="./assets/icons/brain.svg" width="65"/>
-<br><b>Machine Learning</b>
-</td>
-<td align="center">
-<img src="./assets/icons/neural.svg" width="65"/>
-<br><b>Neural Networks</b>
-</td>
-<td align="center">
-<img src="./assets/icons/robot.svg" width="65"/>
-<br><b>AI Agents</b>
+<td width="50%" valign="top">
+<a href="https://github.com/Likesh1235/she-ai"><img src="./assets/portfolio/she-ai.png" width="100%" alt="SHE-AI: self-healing workflow system"/></a>
+<p><strong>SHE-AI</strong></p>
+<p>A self-healing enterprise-workflow prototype that explores monitoring, decisions, corrective actions and audit records through multiple agents.</p>
+<a href="https://github.com/Likesh1235/she-ai">Source and project documentation ↗</a>
 </td>
 </tr>
 </table>
 
-</div>
+> The artwork above illustrates each project's focus; it is not a product screenshot or evaluation result. Team-based and prototype scope, setup steps, and implementation details are described in the individual repositories.
 
-### Additional Technologies
+[Browse every public repository ↗](https://github.com/Likesh1235?tab=repositories)
+
+## About me
+
+| | |
+| :--- | :--- |
+| **Education** | B.Tech, Computer Science and Engineering (AI & ML) |
+| **University** | SRM Institute of Science and Technology |
+| **Expected graduation** | 2028 |
+| **Location** | Tamil Nadu, India |
+| **Interests** | Applied AI, machine learning, AI agents, backend development, practical software projects |
+
+My focus is on connecting the model to the application: understanding the data, making the model accessible through an API, and presenting results in a useful interface. I am continuing to develop my engineering fundamentals through coursework and hands-on projects.
+
+## Technology & learning
+
+<table>
+<tr>
+<td align="center" width="25%"><img src="./assets/icons/python.svg" width="58" alt="Python"/><br/><b>Python</b></td>
+<td align="center" width="25%"><img src="./assets/icons/java.svg" width="58" alt="Java"/><br/><b>Java</b></td>
+<td align="center" width="25%"><img src="./assets/icons/brain.svg" width="58" alt="Machine learning"/><br/><b>Machine learning</b></td>
+<td align="center" width="25%"><img src="./assets/icons/neural.svg" width="58" alt="Neural networks"/><br/><b>Neural networks</b></td>
+</tr>
+<tr>
+<td align="center"><img src="./assets/icons/database.svg" width="58" alt="Databases"/><br/><b>Databases</b></td>
+<td align="center"><img src="./assets/icons/spring.svg" width="58" alt="Spring Boot"/><br/><b>Spring Boot</b></td>
+<td align="center"><img src="./assets/icons/docker.svg" width="58" alt="Docker"/><br/><b>Docker</b></td>
+<td align="center"><img src="./assets/icons/robot.svg" width="58" alt="AI agents"/><br/><b>AI agents</b></td>
+</tr>
+</table>
+
+### Technologies explored in projects and ongoing learning
+
+- **Data and ML:** NumPy, pandas, TensorFlow/Keras, model evaluation and anomaly detection.
+- **AI workflows:** Large language models, generative AI and workflow orchestration.
+- **Application development:** FastAPI, REST APIs, React, SQL and Spring Boot.
+- **Developer tooling:** Git, GitHub, Docker and VS Code.
+
+## GitHub activity
+
+[View my live GitHub contribution history ↗](https://github.com/Likesh1235#js-contribution-activity)
+
+<details>
+<summary>View repository-generated GitHub metrics</summary>
+<br/>
+<img src="./metrics.svg" width="100%" alt="GitHub metrics generated by the profile repository workflow"/>
+</details>
+
+## Connect
+
+I'm interested in learning from other builders and exploring practical AI and software engineering applications.
+
+- **Email:** [likeshkanna74@gmail.com](mailto:likeshkanna74@gmail.com)
+- **LinkedIn:** [Likesh Kanna](https://www.linkedin.com/in/likesh-kanna-77467b30b)
+- **GitHub:** [@Likesh1235](https://github.com/Likesh1235)
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Generative%20AI-A855F7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-
-</div>
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="metrics.svg" width="95%" alt="GitHub Analytics"/>
-
-</div>
-
----
-
-# 📅 Contribution Calendar
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/00E5FF/Likesh1235" width="100%" alt="GitHub Contribution Calendar"/>
-
-</div>
-
----
-
-# 📬 Let's Connect
-
-<div align="center">
-
-<a href="mailto:likeshkanna74@gmail.com">
-<img src="https://img.shields.io/badge/Email-00E5FF?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/likesh-kanna-77467b30b">
-<img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Likesh1235">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Likesh1235&style=for-the-badge&color=00E5FF" alt="Profile Views"/>
-
-### 💙 Thanks for visiting my profile!
-
-**Keep Learning. Keep Building. Keep Improving.**
+**Keep learning. Keep building. Keep improving.**
 
 </div>
