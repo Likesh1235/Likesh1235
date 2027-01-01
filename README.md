@@ -53,7 +53,9 @@ class LikeshKanna:
 
 <div align="center">
 
-<img src="./assets/profile-sections/education.png" width="100%" alt="B.Tech in Computer Science and Engineering, Artificial Intelligence &amp; Machine Learning, SRM Institute of Science and Technology, graduating in 2028."/>
+| 🎓 Degree | 🏫 University | 🧠 Specialization | 📅 Graduation |
+|:---:|:---:|:---:|:---:|
+| **B.Tech** | **SRM Institute of Science and Technology** | **CSE (AI & ML)** | **2028** |
 
 </div>
 
@@ -63,7 +65,44 @@ class LikeshKanna:
 
 <div align="center">
 
-<img src="./assets/profile-sections/tech-stack.png" width="100%" alt="Technology toolkit: Python, Java, Spring Boot, Docker, Database, Machine Learning, Neural Networks, AI Agents."/>
+<table>
+<tr>
+<td align="center" width="140">
+<img src="./assets/icons/python.svg" width="65"/>
+<br><b>Python</b>
+</td>
+<td align="center" width="140">
+<img src="./assets/icons/java.svg" width="65"/>
+<br><b>Java</b>
+</td>
+<td align="center" width="140">
+<img src="./assets/icons/spring.svg" width="65"/>
+<br><b>Spring Boot</b>
+</td>
+<td align="center" width="140">
+<img src="./assets/icons/docker.svg" width="65"/>
+<br><b>Docker</b>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="./assets/icons/database.svg" width="65"/>
+<br><b>Database</b>
+</td>
+<td align="center">
+<img src="./assets/icons/brain.svg" width="65"/>
+<br><b>Machine Learning</b>
+</td>
+<td align="center">
+<img src="./assets/icons/neural.svg" width="65"/>
+<br><b>Neural Networks</b>
+</td>
+<td align="center">
+<img src="./assets/icons/robot.svg" width="65"/>
+<br><b>AI Agents</b>
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -71,7 +110,12 @@ class LikeshKanna:
 
 <div align="center">
 
-<img src="./assets/profile-sections/additional-tech.png" width="100%" alt="MySQL, Generative AI, LLMs, Git, GitHub, VS Code."/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Generative%20AI-A855F7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 
 </div>
 
